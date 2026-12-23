@@ -1,1 +1,7 @@
-test_case/genome/Pfam_subset.fa.vatf
+# generated VAT indexes (users build these themselves)
+*.vatf
+*.vatd
+
+# script / benchmark output
+examples/out/
+benchmark_out/
